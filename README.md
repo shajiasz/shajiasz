@@ -9,6 +9,9 @@ Indie builder from Shenzhen, learning English (B1 → B2) and building tools for
 - **[B1 Reading Checker](https://github.com/shajiasz/b1-reading-checker)** — a dependency-free Python CLI that estimates English text difficulty for B1 learners.
 - **[cefr-wordlist](https://github.com/shajiasz/cefr-wordlist)** — 8,679 English words graded A1–C2 as CSV/JSON, for developers building language tools.
 
+- **[Subtitle Vocab Miner](https://github.com/shajiasz/subtitle-vocab-miner)** — mine the words a show actually uses from a season of subtitles, ranked by frequency, exported to Anki.
+- **[Flash Reader](https://shajiasz.github.io/flash-reader/)** — RSVP speed reader in a single HTML file; paste text and read one word at a time at up to 800 wpm.
+
 ## 🛠 Stack
 
 Python · JavaScript · Cloudflare (Pages, Workers, D1, Workers AI) · Chrome Extensions (MV3)
