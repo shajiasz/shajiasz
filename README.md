@@ -12,6 +12,9 @@ Indie builder from Shenzhen, learning English (B1 → B2) and building tools for
 - **[Subtitle Vocab Miner](https://github.com/shajiasz/subtitle-vocab-miner)** — mine the words a show actually uses from a season of subtitles, ranked by frequency, exported to Anki.
 - **[Flash Reader](https://shajiasz.github.io/flash-reader/)** — RSVP speed reader in a single HTML file; paste text and read one word at a time at up to 800 wpm.
 
+- **[Home Broadband Log](https://github.com/shajiasz/home-broadband-log)** — record home broadband speed/latency/loss over time and generate an evening-peak report. （家庭宽带日志）
+- **[Home Vault](https://shajiasz.github.io/home-vault/)** — track where things are and when they expire, in one local HTML file. （物品收纳 · 到期提醒）
+
 ## 🛠 Stack
 
 Python · JavaScript · Cloudflare (Pages, Workers, D1, Workers AI) · Chrome Extensions (MV3)
